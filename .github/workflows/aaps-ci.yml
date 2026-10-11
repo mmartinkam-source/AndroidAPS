@@ -54,10 +54,7 @@ jobs:
           fi
           echo "GDRIVE_OAUTH2=${{ secrets.GDRIVE_OAUTH2 }}" >> $GITHUB_ENV
 
-      - name: Check Secrets
-        run: |
-          echo "🔍 Checking required secrets..."
-          MISSING=0
+
 
           check_secret() {
             if [ -z "$1" ]; then
